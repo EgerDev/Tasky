@@ -50,7 +50,7 @@ jobs:
       matrix:
         include:
           - arch: x86_64
-            runner: ubuntu-22.04
+            runner: instabox-medium
             qt_host: linux
             qt_arch: linux_gcc_64
             qt_version: 6.8.3
